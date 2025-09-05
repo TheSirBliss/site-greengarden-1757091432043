@@ -1,0 +1,20 @@
+/* styles/Home.module.css (modifica) */
+/* ... (Stili precedenti) ... */
+
+.testimonials {
+  margin-top: 2rem;
+}
+
+.testimonialCarousel {
+  display: flex;
+  overflow-x: auto; /* Aggiunge scorrimento orizzontale */
+  -webkit-overflow-scrolling: touch; /* Migliora scorrimento su mobile */
+}
+
+.testimonial {
+  min-width: 250px; /* Larghezza minima per ogni testimonianza */
+  margin: 0 1rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}

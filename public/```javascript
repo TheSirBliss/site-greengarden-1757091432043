@@ -1,0 +1,19 @@
+// pages/cookie-policy.js
+import Link from 'next/link';
+import Head from 'next/head';
+import Footer from '../components/Footer';
+
+export default function CookiePolicy() {
+  return (
+    <>
+      <Head>
+        <title>Cookie Policy | GreenGarden</title>
+        <meta name="description" content="Informativa sui cookie di GreenGarden" />
+      </Head>
+      <Link href="/">Home</Link>
+      <h1>Cookie Policy</h1>
+      <p>Testo placeholder per la Cookie Policy. Sostituire con il testo effettivo.</p>
+      <Footer />
+    </>
+  );
+}

@@ -1,0 +1,15 @@
+```css
+/* styles/Home.module.css  -  Aggiungere queste classi CSS */
+.servizio {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.servizio button {
+  background-color: #2E7D32;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+}
